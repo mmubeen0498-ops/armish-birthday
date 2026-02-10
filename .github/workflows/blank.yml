@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy 13th Birthday Armish 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+      color: white;
+      text-align: center;
+    }
+    .card {
+      margin: 30px auto;
+      background: rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 25px;
+      max-width: 90%;
+    }
+    button {
+      background: #ff4f8b;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    img {
+      width: 100%;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="music/straykids.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+  <h1>🎉 Happy 13th Birthday 🎉</h1>
+  <h2>Dear Armish 💖</h2>
+  <p>
+    Welcome to your teenage years 🥳<br>
+    You’re amazing and so special ✨<br>
+    I’m lucky to have you as my best friend 💕
+  </p>
+  <button onclick="playMusic()">▶ Tap to Play Stray Kids 🎵</button>
+</div>
+
+<div class="card">
+  <h2>💫 Stray Kids Gallery 💫</h2>
+  <div class="gallery">
+    <img src="images/skz1.jpg">
+    <img src="images/skz2.jpg">
+    <img src="images/skz3.jpg">
+    <img src="images/skz4.jpg">
+  </div>
+</div>
+
+<script>
+  function playMusic() {
+    document.getElementById("music").play();
+  }
+</script>
+
+</body>
+</html>
